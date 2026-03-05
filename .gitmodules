@@ -1,0 +1,3 @@
+[submodule "cpp/external/spectra"]
+	path = cpp/external/spectra
+	url = https://github.com/yixuan/spectra
